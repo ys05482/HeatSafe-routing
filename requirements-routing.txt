@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+networkx
+geopandas
+shapely
+pvlib
+pandas
+numpy
+osmnx
+requests
+python-dotenv
+matplotlib
